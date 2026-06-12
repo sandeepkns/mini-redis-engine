@@ -1,0 +1,6 @@
+# Binaries and executables
+*.exe
+mini-redis
+
+# Local Runtime WAL Databases
+*.wal
